@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:
+    radial-gradient(circle at top,#1f1f1f 0%,#0b0b0b 60%);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* fondos decorativos */
+body::before{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:radial-gradient(circle, rgba(212,175,55,.12), transparent 70%);
+    top:-200px;
+    right:-150px;
+    pointer-events:none;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:radial-gradient(circle, rgba(212,175,55,.08), transparent 70%);
+    bottom:-150px;
+    left:-150px;
+    pointer-events:none;
+}
+
+/* 🔥 LAYOUT NUEVO: izquierda tipo panel */
+.container{
+    min-height:100vh;
+    display:flex;
+    justify-content:flex-start;   /* antes center */
+    align-items:center;
+    padding:40px 60px;           /* más aire profesional */
+}
+
+/* CARD estilo panel lateral */
+.card{
+    width:100%;
+    max-width:420px;
+
+    background:rgba(18,18,18,.92);
+    backdrop-filter:blur(14px);
+
+    padding:35px;
+
+    border-radius:24px;
+
+    border:1px solid rgba(212,175,55,.25);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.65),
+    0 0 25px rgba(212,175,55,.08);
+}
+
+/* logo */
+.logo{
+    text-align:center;
+    font-size:3rem;
+    color:#D4AF37;
+    margin-bottom:10px;
+    text-shadow:0 0 12px rgba(212,175,55,.5);
+}
+
+h1{
+    text-align:center;
+    color:#D4AF37;
+    font-size:2rem;
+    letter-spacing:4px;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    color:#9e9e9e;
+    margin-bottom:30px;
+}
+
+.field{
+    margin-bottom:18px;
+}
+
+label{
+    display:block;
+    color:#D4AF37;
+    margin-bottom:8px;
+    font-size:.85rem;
+}
+
+/* inputs base */
+input,
+select{
+    width:100%;
+    padding:15px;
+
+    background:#0d0d0d;
+    color:white;
+
+    border:1px solid #2a2a2a;
+    border-radius:12px;
+
+    outline:none;
+    transition:.25s;
+}
+
+input:focus,
+select:focus{
+    border-color:#D4AF37;
+    box-shadow:0 0 15px rgba(212,175,55,.2);
+}
+
+/* botón */
+button{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+
+    cursor:pointer;
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:1px;
+
+    color:#111;
+
+    background:linear-gradient(135deg,#D4AF37,#F2D675);
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(212,175,55,.35);
+}
+
+/* =========================
+   🔥 DATEPICKER FIX PRO
+   ========================= */
+
+/* input del calendario (lo más importante) */
+.react-datepicker-wrapper{
+    width:100%;
+}
+
+.react-datepicker__input-container input{
+    width:100% !important;
+    padding:15px;
+
+    background:#0d0d0d;
+
+    color:white;
+
+    border:1px solid #2a2a2a;
+    border-radius:12px;
+
+    outline:none;
+    transition:.25s;
+}
+
+/* hover/focus igual que inputs */
+.react-datepicker__input-container input:focus{
+    border-color:#D4AF37;
+    box-shadow:0 0 15px rgba(212,175,55,.2);
+}
+
+/* calendario popup */
+.react-datepicker{
+    background:#121212 !important;
+
+    border:1px solid rgba(212,175,55,.25) !important;
+
+    color:white !important;
+
+    border-radius:14px !important;
+
+    overflow:hidden;
+}
+
+/* header */
+.react-datepicker__header{
+    background:#0d0d0d !important;
+    border-bottom:1px solid rgba(212,175,55,.2) !important;
+}
+
+/* textos */
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header{
+    color:#D4AF37 !important;
+}
+
+/* días */
+.react-datepicker__day{
+    color:white !important;
+}
+
+.react-datepicker__day:hover{
+    background:rgba(212,175,55,.2) !important;
+}
+
+.react-datepicker__day--selected{
+    background:#D4AF37 !important;
+    color:#111 !important;
+}
+
+.react-datepicker__day--disabled{
+    color:#333 !important;
+}
