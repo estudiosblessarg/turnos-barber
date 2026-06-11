@@ -14,7 +14,7 @@ import {
 import { db } from "./firebase";
 
 const CONFIG = {
-  whatsapp: "5491123456789",
+  whatsapp: "5491157054617",
 
   barberia: "ROYAL BARBER",
 
